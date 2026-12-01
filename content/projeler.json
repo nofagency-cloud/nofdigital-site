@@ -1,0 +1,28 @@
+{
+  "projeler": [
+    {
+      "baslik": "Dinamo SK",
+      "etiket1": "Spor Kulübü",
+      "etiket2": "Maç Çekimi + Sosyal Medya",
+      "aciklama": "Maç günü çekimleri, takım kareleri ve sezon boyu sosyal medya içerikleri.",
+      "kapak": "/assets/proj-dinamo.jpg",
+      "kapak_aciklama": "Dinamo SK voleybol takımı maç sırasında halka olmuş kutlama yapıyor"
+    },
+    {
+      "baslik": "Koza Akademi SK",
+      "etiket1": "Spor Akademisi",
+      "etiket2": "Fotoğraf + Tasarım",
+      "aciklama": "Maç ve antrenman çekimlerinden hazırlanan NOF × Koza ortak tasarım serisi.",
+      "kapak": "/assets/proj-koza.jpg",
+      "kapak_aciklama": "NOF Digital ve Koza Atletik ortak tasarımı: maç ve antrenman kareleri"
+    },
+    {
+      "baslik": "Alfa Spor Kulübü",
+      "etiket1": "Spor Kulübü",
+      "etiket2": "Kampanya Tasarımı + Reels",
+      "aciklama": "2026-2027 sezonu basketbol ve voleybol kayıt kampanyası, afişler ve kinetik tipografi Reels.",
+      "kapak": "/assets/proj-alfa.jpg",
+      "kapak_aciklama": "Alfa Spor Kulübü 2026-2027 sezonu basketbol ve voleybol kayıt afişi"
+    }
+  ]
+}

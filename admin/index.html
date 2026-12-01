@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>NOF Digital · Yönetim Paneli</title>
+<link rel="icon" href="/assets/favicon.png">
+<script>window.CMS_MANUAL_INIT = true;</script>
+<script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+</head>
+<body>
+<script>
+var resim = function (name, label) { return { name: name, label: label, widget: 'image', choose_url: false }; };
+CMS.init({
+  config: {
+    load_config_file: false,
+    backend: {
+      name: 'github',
+      repo: 'nofagency-cloud/nofdigital-site',
+      branch: 'main',
+      base_url: window.location.origin,
+      auth_endpoint: 'api/auth',
+      commit_messages: { update: 'Panel: {{slug}} güncellendi', uploadMedia: 'Panel: {{path}} yüklendi', deleteMedia: 'Panel: {{path}} silindi' }
+    },
+    site_url: window.location.origin,
+    logo_url: '/assets/nof-logo-white.png',
+    media_folder: 'assets/uploads',
+    public_folder: '/assets/uploads',
+    collections: [{
+      name: 'icerik', label: 'Site İçeriği', editor: { preview: false },
+      files: [
+        { name: 'paketler', label: 'Paketler', file: 'content/paketler.json',
+          fields: [{ name: 'paketler', label: 'Paketler', label_singular: 'Paket', widget: 'list', summary: '{{fields.ad}} · {{fields.alt_baslik}}', fields: [
+            { name: 'ad', label: 'Paket adı', widget: 'string', hint: 'Örn: STARTER, ELITE • SPORTS' },
+            { name: 'alt_baslik', label: 'Alt başlık', widget: 'string', hint: 'Örn: 6 Reels' },
+            { name: 'ozellikler', label: 'Özellikler', label_singular: 'Özellik', widget: 'list', field: { name: 'madde', label: 'Madde', widget: 'string' } },
+            { name: 'one_cikan', label: 'Öne çıkar (mor çerçeve, "Spor kulüplerine özel" etiketi)', widget: 'boolean', default: false, required: false }
+          ] }] },
+        { name: 'projeler', label: 'Projeler', file: 'content/projeler.json',
+          fields: [{ name: 'projeler', label: 'Projeler', label_singular: 'Proje', widget: 'list', summary: '{{fields.baslik}}', fields: [
+            { name: 'baslik', label: 'Proje adı', widget: 'string' },
+            { name: 'etiket1', label: 'Etiket 1', widget: 'string', hint: 'Örn: Spor Kulübü' },
+            { name: 'etiket2', label: 'Etiket 2', widget: 'string', required: false, hint: 'Örn: Maç Çekimi + Sosyal Medya' },
+            { name: 'aciklama', label: 'Kısa açıklama', widget: 'text' },
+            resim('kapak', 'Kapak görseli (dikey, 4:5 önerilir)'),
+            { name: 'kapak_aciklama', label: 'Görsel açıklaması (erişilebilirlik)', widget: 'string', required: false }
+          ] }] },
+        { name: 'referanslar', label: 'Referans logoları', file: 'content/referanslar.json',
+          fields: [
+            { name: 'kulupler', label: 'Üst satır: Spor kulüpleri', label_singular: 'Logo', widget: 'list', summary: '{{fields.ad}}', fields: [
+              { name: 'ad', label: 'Kurum adı', widget: 'string' }, resim('logo', 'Logo'),
+              { name: 'zemin', label: 'Kart zemini', widget: 'select', options: ['Açık', 'Koyu', 'Siyah'], default: 'Açık', hint: 'Beyaz yazılı logolar için Koyu seçin' } ] },
+            { name: 'markalar', label: 'Alt satır: Markalar ve okullar', label_singular: 'Logo', widget: 'list', summary: '{{fields.ad}}', fields: [
+              { name: 'ad', label: 'Kurum adı', widget: 'string' }, resim('logo', 'Logo'),
+              { name: 'zemin', label: 'Kart zemini', widget: 'select', options: ['Açık', 'Koyu', 'Siyah'], default: 'Açık' } ] }
+          ] },
+        { name: 'site', label: 'Rakamlar ve iletişim', file: 'content/site.json',
+          fields: [
+            { name: 'istatistik', label: 'Ana sayfa rakamları', widget: 'object', fields: [
+              { name: 'markalar', label: 'Çalışılan marka sayısı', widget: 'number', value_type: 'int' },
+              { name: 'projeler', label: 'Tamamlanan proje', widget: 'number', value_type: 'int' },
+              { name: 'sektorler', label: 'Farklı sektör', widget: 'number', value_type: 'int' } ] },
+            { name: 'iletisim', label: 'İletişim', widget: 'object', fields: [
+              { name: 'telefon', label: 'Telefon (görünen)', widget: 'string', hint: '+90 540 004 31 14' },
+              { name: 'whatsapp', label: 'WhatsApp numarası', widget: 'string', hint: 'Başında + olmadan, ülke koduyla: 905400043114' },
+              { name: 'eposta', label: 'E-posta', widget: 'string' },
+              { name: 'instagram', label: 'Instagram kullanıcı adı', widget: 'string', hint: '@ olmadan: nofdigital' },
+              { name: 'adres', label: 'Adres', widget: 'string' } ] }
+          ] }
+      ]
+    }]
+  }
+});
+</script>
+</body>
+</html>

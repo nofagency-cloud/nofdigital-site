@@ -1,0 +1,63 @@
+{
+  "paketler": [
+    {
+      "ad": "STARTER",
+      "alt_baslik": "6 Reels",
+      "ozellikler": [
+        "6 profesyonel Reels çekimi",
+        "Video kurgu ve montaj",
+        "Kreatif içerik planlaması",
+        "Meta Ads reklam yönetimi",
+        "Reklam kampanyalarının optimizasyonu",
+        "Aylık içerik planlaması"
+      ],
+      "one_cikan": false
+    },
+    {
+      "ad": "GROWTH",
+      "alt_baslik": "8 Reels",
+      "ozellikler": [
+        "8 profesyonel Reels çekimi",
+        "Video kurgu ve montaj",
+        "Kreatif konsept geliştirme",
+        "Meta Ads reklam yönetimi",
+        "Reklam kampanyalarının optimizasyonu",
+        "Aylık içerik stratejisi",
+        "Performans değerlendirmesi"
+      ],
+      "one_cikan": false
+    },
+    {
+      "ad": "PREMIUM",
+      "alt_baslik": "12 Reels",
+      "ozellikler": [
+        "12 profesyonel Reels çekimi",
+        "Video kurgu ve montaj",
+        "Kreatif konsept ve senaryo geliştirme",
+        "Meta Ads reklam yönetimi",
+        "Reklam kampanyalarının optimizasyonu",
+        "Aylık içerik stratejisi",
+        "Performans değerlendirmesi",
+        "Marka odaklı kreatif üretim"
+      ],
+      "one_cikan": false
+    },
+    {
+      "ad": "ELITE • SPORTS",
+      "alt_baslik": "12 Reels + 2 Maç",
+      "ozellikler": [
+        "12 profesyonel Reels çekimi",
+        "Ayda 2 maç fotoğraf ve video çekimi",
+        "Maç günü içerik üretimi",
+        "Video kurgu ve montaj",
+        "Kreatif konsept geliştirme",
+        "Meta Ads reklam yönetimi",
+        "Reklam kampanyalarının optimizasyonu",
+        "Aylık içerik stratejisi",
+        "Performans değerlendirmesi",
+        "Öncelikli içerik planlaması"
+      ],
+      "one_cikan": true
+    }
+  ]
+}

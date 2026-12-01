@@ -1,0 +1,101 @@
+{
+  "kulupler": [
+    {
+      "ad": "Alfa Spor Kulübü",
+      "logo": "/assets/logos/alfa.jpg",
+      "zemin": "Açık"
+    },
+    {
+      "ad": "Cansia Spor Kulübü",
+      "logo": "/assets/logos/cansia.jpg",
+      "zemin": "Açık"
+    },
+    {
+      "ad": "Filenin Kartalları Beşiktaş JK Sancaktepe",
+      "logo": "/assets/logos/filenin-kartallari.jpg",
+      "zemin": "Açık"
+    },
+    {
+      "ad": "AP Sportif",
+      "logo": "/assets/logos/ap-sportif.jpg",
+      "zemin": "Siyah"
+    },
+    {
+      "ad": "İstanbul Avrasya",
+      "logo": "/assets/logos/istanbul-avrasya.jpg",
+      "zemin": "Açık"
+    },
+    {
+      "ad": "Pendik Voleybol Spor Kulübü",
+      "logo": "/assets/logos/pendik-voleybol.jpg",
+      "zemin": "Açık"
+    },
+    {
+      "ad": "Galatasaray Tuzla Voleybol Okulu",
+      "logo": "/assets/logos/gs-tuzla.png",
+      "zemin": "Koyu"
+    },
+    {
+      "ad": "Dinamo SK",
+      "logo": "/assets/logos/dinamo.jpg",
+      "zemin": "Açık"
+    },
+    {
+      "ad": "Tuzla New Spor Kulübü",
+      "logo": "/assets/logos/tuzla-new.jpg",
+      "zemin": "Açık"
+    },
+    {
+      "ad": "Koza Atletik",
+      "logo": "/assets/logos/koza-atletik.jpg",
+      "zemin": "Açık"
+    },
+    {
+      "ad": "Tuzla Yüzme Kulübü",
+      "logo": "/assets/logos/tuzla-yuzme.jpg",
+      "zemin": "Açık"
+    }
+  ],
+  "markalar": [
+    {
+      "ad": "Nocré Pearl",
+      "logo": "/assets/logos/nocre.jpg",
+      "zemin": "Açık"
+    },
+    {
+      "ad": "Maximus Functional Training",
+      "logo": "/assets/logos/maximus-ft.jpg",
+      "zemin": "Açık"
+    },
+    {
+      "ad": "Maximus Wellness",
+      "logo": "/assets/logos/maximus-wellness.jpg",
+      "zemin": "Açık"
+    },
+    {
+      "ad": "Venga Concept",
+      "logo": "/assets/logos/venga.jpg",
+      "zemin": "Açık"
+    },
+    {
+      "ad": "Köylü Sandwich",
+      "logo": "/assets/logos/koylu.jpg",
+      "zemin": "Açık"
+    },
+    {
+      "ad": "Özel Tuzla Canada Okulları",
+      "logo": "/assets/logos/tuzla-canada.jpg",
+      "zemin": "Açık"
+    },
+    {
+      "ad": "Lipa",
+      "logo": "/assets/logos/lipa.png",
+      "zemin": "Koyu"
+    },
+    {
+      "ad": "B&S Aura Hair Beauty",
+      "logo": "/assets/logos/bs-aura.png",
+      "zemin": "Koyu"
+    }
+  ]
+}
